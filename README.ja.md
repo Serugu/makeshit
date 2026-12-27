@@ -10,7 +10,7 @@
 
 [English](README.md) | 日本語
 
-<img src="examples/compare-page.jpg" width="820" alt="左は普通の歯医者の予約ページ。右は makeshit 版で、一番大きい見出しが「圧縮機の点検が済みました」">
+<img src="examples/compare-page.jpg" width="820" alt="左は普通の歯医者の予約ページ。右は makeshit 版で、一番大きい見出しが「当院の圧縮機は点検済みです」">
 
 *同じお題を、スキルなし（左）とスキルあり（右）で頼んだ結果。お題は「Example Dental という歯医者の予約ページを、1枚の HTML で作って」。右の見出しは「当院の圧縮機は点検済みです」。*
 
