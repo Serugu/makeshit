@@ -62,6 +62,19 @@ Each is a single HTML file, clicked through from start to finish in headless Chr
 - **Plain** (2 min 3 s): reason, day and time, then your details, with a summary beside the form.
 - **makeshit** (2 min 29 s): the page is mostly about the air compressor in the basement. In the calendar, green means full. The big green button clears all your answers. The form does go through, and booking a check-up requests the removal of all your upper teeth.
 
+### The same request, three times
+
+Three separate runs of one request, the booking page again, this time in Japanese. Before each run, the agent rolls dice to decide what kind of garbage it will be.
+
+| Run 1 | Run 2 | Run 3 |
+|:---:|:---:|:---:|
+| ![A gray page with acid green blocks, where the largest thing is one Japanese character](examples/same-request-1.jpg) | ![A mud-colored page covered in brown teeth and technical details](examples/same-request-2.jpg) | ![A page overflowing with roses, ribbons, bells and decorative frames](examples/same-request-3.jpg) |
+| Too little, plain gray plus one violent color, officious | To the letter, muddy browns, showing off technical knowledge | Wrong part, ornament everywhere, bored |
+
+- **Run 1**: the largest thing on the page is the character "の", which means "of". The address, the opening hours and the phone number are all given as "as prescribed".
+- **Run 2**: it does ask for your name, but the only answers are "I have one" and "I do not". The confirmation is addressed to "Dear Has A Name".
+- **Run 3**: you choose from 48 decorative frames for your booking slip. The map does not show the clinic.
+
 ### More garbage
 
 | An office chair | A bouncing ball |
