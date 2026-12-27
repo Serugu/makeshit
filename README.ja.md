@@ -5,7 +5,7 @@
 **どんな成果物も、わざとゴミにして、ものすごく誇らしげに渡してくるエージェントスキル。**
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
-[![skills.sh](https://skills.sh/b/Serugu/makeshit)](https://www.skills.sh/serugu/makeshit/makeshit)
+[![skills.sh](https://img.shields.io/badge/skills.sh-makeshit-black?style=flat-square)](https://www.skills.sh/serugu/makeshit/makeshit)
 [![agentskill.sh](https://img.shields.io/badge/agentskill.sh-makeshit-orange?style=flat-square)](https://agentskill.sh/@serugu/makeshit)
 
 [English](README.md) | 日本語
