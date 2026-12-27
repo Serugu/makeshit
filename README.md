@@ -100,7 +100,7 @@ npx skills add Serugu/makeshit
 
 The whole skill is one file, [`SKILL.md`](skills/makeshit/SKILL.md). It takes the agent through these steps:
 
-1. Picture who made it: a grown adult with a job, who cares far too much about one wrong thing and thinks the result came out great. Each piece gets a different person.
+1. Roll four ten-sided dice, with a real random number generator. They decide what is wrong with the whole piece, how it looks, what the maker is like and how the agent boasts about it. The maker is always a grown adult with a job who thinks the result came out great. Without the dice, the agent keeps having the same ideas.
 2. Mix three kinds of bad:
 
    | Kind | What it is |

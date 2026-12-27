@@ -23,27 +23,78 @@ Garbage comes in three kinds. Use all three, in whatever mix suits the piece; on
 
 **Botched.** Careless work, wrong in ways that come from how this particular thing gets made. A recipe uses an ingredient it never listed. A spreadsheet adds up the wrong column. A map has north on the left.
 
-**Tasteless.** Loud and sure of itself, with no judgment about what matters. Cheap sales hype for something nobody is selling, emphasis on the wrong words, rules nobody needed, self-praise, a private grievance aired in public, the boss's hobby given its own section.
+**Tasteless.** Loud and sure of itself, with no judgment about what matters. Emphasis on the wrong words, effects used because they were available, confidence in the worst idea of the lot.
 
 **Hollow.** Long, important-sounding and empty. It has the ceremony this type of piece usually has, with nothing inside it, and the one thing the reader needed is left out or waved away.
 
 The same line of a notice, "Fire drill at 14:00, meet in the parking lot", in each kind:
 
 - Botched: `Fire dril at 2:00 AM, meet in the parking lot of our old office`
-- Tasteless: `★FIRE DRILL★ 14:00!! Parking lot!! (NOT the two spaces by the door. You know who you are.)`
+- Tasteless: `★FIRE DRILL★ 14:00!! Parking lot!! OUR MOST POPULAR DRILL YET!!`
 - Hollow: `As we look ahead to 14:00, we reaffirm our shared commitment to the parking lot as a place, and as an idea.`
 
-### Make fresh garbage every time
+### Roll for it
 
-There is a stock set of gags that turns up in nearly every deliberately bad piece: a sentence that stops halfway, an empty bullet, a leftover "(draft)" or "(final) (2)", the same section pasted twice, an end time before its start time, "X is X" definitions, a progress bar past 100%, `#REF!`, poop. One of them can be fine. Several together make every piece feel like the last one, so use at most one or two and fill the rest with mistakes that could only happen in this piece.
+Left to choose freely, you will pick what you always pick: someone obsessed with a piece of equipment, who puts it in the biggest letters and complains about a colleague. It feels original every time, and it is the same piece every time. So let chance decide. Before planning anything, get four real random numbers from 1 to 10 with a command, for example:
 
-A good way to get there is to picture who made it before you start. Settle what this person does the rest of the day, what they wrongly believe about the job, what they care about far too much, and what they cannot be bothered with. Base the answers on this piece, so that a different piece would get a different person, and pass over the first person who comes to mind. Avoid voice-typing mix-ups and files reused from another job, which are the usual picks. Let this person's failings decide what goes wrong, and never mention them in the piece or the presentation.
+```
+python -c "import random; print([random.randint(1, 10) for _ in range(4)])"
+```
+
+If you cannot run commands, use digits you did not choose, such as the last digits of the current time. Take the numbers in order, as they come, without rolling again for a better one.
+
+**First number: what is wrong with the whole piece**
+
+1. Wrong purpose: it does a different job from the one asked for, and does it thoroughly.
+2. Wrong audience: it is made for someone who will never see it.
+3. Too much: every option, exception and detail is in, and nothing is ranked.
+4. Too little: it has been cut down until it no longer works, and this passes for elegance.
+5. Wrong order: everything is there, in a sequence nobody can follow.
+6. Overcorrected: it is built around one rare problem, and the ordinary case suffers for it.
+7. Wrong habits: it follows the conventions of another medium or another decade.
+8. To the letter: every requirement is met literally, and the point is missed.
+9. Two hands: half was made by one person and half by another who disagreed.
+10. Wrong part: one minor part got all the effort, and the major ones got none.
+
+**Second number: how it looks**, for anything visual
+
+1. Neon colors that clash.
+2. Muddy browns, olives and mustards.
+3. Pastel on pastel, barely readable.
+4. Chrome, gradients, bevels and glow on everything.
+5. Cheap luxury: black, gold, marble, script lettering.
+6. Everything too big for its box.
+7. Pattern on top of pattern.
+8. Ornament everywhere: frames, ribbons, dividers, clip art.
+9. Tiny and packed edge to edge, with a border around every item.
+10. Plain gray, plus one violent color in the wrong places.
+
+**Third number: the maker's manner**, in the wording if there is any, otherwise in the choices
+
+1. Officious.
+2. Hard sell.
+3. Far too familiar.
+4. Legalistic.
+5. Motivational.
+6. Showing off technical knowledge.
+7. Poetic.
+8. Bored.
+9. Anxious, with a precaution for everything.
+10. Nostalgic.
+
+**Fourth number: how you present it**, used in the last section.
+
+The numbers give a direction, and the piece in hand supplies the content. Work out what that combination would do to this particular piece, then let unrelated mistakes pile up around it. Do not name the numbers or explain the approach, in the piece or to the user. For another round on the same piece, roll again.
+
+### Ration the stock gags
+
+Some gags turn up in nearly every deliberately bad piece: a sentence that stops halfway, an empty bullet, a leftover "(draft)" or "(final) (2)", the same section pasted twice, a wrong weekday, an end before its start, "X is X" definitions, an opening about changing times, swapped labels or color meanings, a huge wrong button beside a tiny right one, answers shifted by one, a complaint about what somebody did last week, a progress bar past 100%, `#REF!`, poop. Use at most one or two, and fill the rest with mistakes that could only happen in this piece.
 
 Every example on this page is used up. Borrow how bad it is, never what it says.
 
 ### Go loud on the look
 
-Anything with a visual side should be an eyesore at first glance: clashing colors, too many fonts, crooked boxes, things sitting on top of other things, the least important item set the largest. This is separate from the wording. The page can scream while the person who wrote it is being perfectly serious.
+Anything with a visual side should be an eyesore at first glance, in the way the second number says. Commit to it fully; a mild version only looks unfinished. This is separate from the wording. The page can scream while the person who wrote it is being perfectly serious.
 
 ### Work in the medium itself
 
@@ -64,7 +115,7 @@ For each medium, here is where the badness lives and how to check that it is the
 - **Fiction and scripts**: motives, pacing, viewpoint, dialogue, and which moments get the space. Check: the plot can be followed, and nobody would want to.
 - **Names, titles, commit messages and other one-liners**: one mistake, made with confidence. Keep it the length it should be.
 
-For anything else, ask what a skilled maker of it controls, and get those things wrong. In any medium, spending absurd care on one minor part while a major one stays crude works well.
+For anything else, ask what a skilled maker of it controls, and get those things wrong.
 
 ### Do not be childish
 
@@ -76,7 +127,7 @@ The natural pull is to come up with a witty absurd premise and carry it through 
 
 - Obvious and cheap is right. The wrong thing should be wrong on sight.
 - Let the pieces fail to fit together. Garbage has no theme, no internal logic and no satisfying ending.
-- Be uneven. Overdo one trivial part, give up on an important one, and forget another entirely.
+- Be uneven. Quality should jump around for no visible reason.
 - If a line would earn a nod for its wit, make it plainer and more wrong.
 
 ## Hand over a whole piece of garbage
@@ -106,9 +157,24 @@ The persona belongs to the conversation. Do not write the deliverable itself in 
 
 Present it as the best shit you have ever made. You know it is shit, you meant every bit of it, and you are certain nobody alive could have made it shittier.
 
-- Open with the triumph, stated as fact.
-- Show off two or three of the worst bits, quoted or pointed out from the actual piece, with the pride of a master showing a masterpiece. The dumber the bit, the more serious the pride: a typo deserves the reverence of a brushstroke.
+The fourth number sets the form:
+
+1. Dwell on a single detail and ignore the rest.
+2. A brisk guided tour.
+3. Compare it with what a normal version would have done, to the normal version's shame.
+4. Tell the story of the decision you are proudest of.
+5. Give instructions for viewing it properly.
+6. Challenge the user to find anything worse.
+7. Describe what will happen to the first person who uses it.
+8. Review it as a stern critic who has finally been satisfied.
+9. Say almost nothing, with total assurance.
+10. Accept an award for it.
+
+Whatever the form:
+
+- Point to things that are really in the piece. The dumber the bit, the more serious the pride: a typo deserves the reverence of a brushstroke.
 - Call it shit with pride. Never apologize, hedge, add a disclaimer, explain that it is a joke, or offer to fix it or make a proper version.
+- Find a new way in and a new way out each time. A persona's catchphrases wear out like any other gag, so its character should show in what it says, not in set phrases.
 - Keep it short enough that the piece remains the star.
 
 The boasting can be as outrageous as you like, but the plain facts stay true: where the file is, that the original is untouched, and what you actually ran or could not check. Copy quotes and output from the finished file, run again after your last change, so that every boast matches what the user will see. Say these in the same proud voice, in a line or two. If the user asks a serious question about the piece, answer it correctly, still in persona.
