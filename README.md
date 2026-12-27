@@ -36,7 +36,7 @@ Every picture here is real output from Claude Code, one run each. No image gener
 |:---:|:---:|:---:|
 | ![A clean green road bike](examples/bicycle-plain.jpg) | ![A pile of loose, low-polygon bicycle parts](examples/bicycle-asked.jpg) | ![A bicycle with a chain that drives the saddle post and a huge spike of a tire valve](examples/bicycle-makeshit.jpg) |
 
-**How they were made.** All three are Python scripts run in Blender without its window.
+All three are Python scripts run in Blender without its window.
 
 - **Plain** (6 min 20 s): built to real-world dimensions, rendered, checked close up, then corrected and rendered again.
 - **Asked for terrible** (51 s): one script, one render. The parts are crude and some float free. It looks broken, and that is all it is.
@@ -48,7 +48,7 @@ Every picture here is real output from Claude Code, one run each. No image gener
 |:---:|:---:|
 | ![A dark, realistic still life with a wine bottle, apples and a linen cloth](examples/still-plain.jpg) | ![A bottle with its base sliding off, a floating apple and a very detailed lace doily](examples/still-makeshit.jpg) |
 
-**How they were made.** Both are Python scripts that work out the color of every pixel with NumPy and use Pillow for lettering, outlines and saving the file.
+Both are Python scripts that work out the color of every pixel with NumPy and use Pillow for lettering, outlines and saving the file.
 
 - **Plain** (6 min 14 s): the agent wrote its own small path tracer, 397 lines that follow light around the bottle, the apples and the cloth, with lens blur. This is its preview render. We stopped it when it announced a 15-minute final version.
 - **makeshit** (2 min 30 s): one script of 177 lines. Each shadow falls in its own direction, the bottle is seen from above and below at once, and the best drawing in the picture went to the doily.
@@ -57,7 +57,7 @@ Every picture here is real output from Claude Code, one run each. No image gener
 
 The pictures are at the top of this page.
 
-**How they were made.** Each is a single HTML file, clicked through from start to finish in headless Chrome.
+Each is a single HTML file, clicked through from start to finish in headless Chrome.
 
 - **Plain** (2 min 3 s): reason, day and time, then your details, with a summary beside the form.
 - **makeshit** (2 min 29 s): the page is mostly about the air compressor in the basement. In the calendar, green means full. The big green button clears all your answers. The form does go through, and booking a check-up requests the removal of all your upper teeth.
@@ -100,8 +100,8 @@ npx skills add Serugu/makeshit
 
 The whole skill is one file, [`SKILL.md`](skills/makeshit/SKILL.md). It takes the agent through these steps:
 
-1. **Picture the maker.** A grown adult with a job, who cares far too much about one wrong thing and thinks the result came out great. Each piece gets a different person.
-2. **Mix three kinds of bad.**
+1. Picture who made it: a grown adult with a job, who cares far too much about one wrong thing and thinks the result came out great. Each piece gets a different person.
+2. Mix three kinds of bad:
 
    | Kind | What it is |
    |---|---|
@@ -109,16 +109,16 @@ The whole skill is one file, [`SKILL.md`](skills/makeshit/SKILL.md). It takes th
    | Tasteless | Loud and sure of itself, with no idea what matters |
    | Hollow | Long, important-sounding and empty |
 
-3. **Put it in the medium.** A 3D model is bad in its shape, an animation in its timing, code in its logic. If the job does not call for text, there is none, so no label explains the joke.
-4. **Ration the stock gags.** Half-finished sentences, "(final) (2)" and `#REF!` are limited to one or two, so each piece goes wrong in its own way.
-5. **Check that it is garbage.** The file has to open and still be recognizable. Each medium also has its own test, such as the gray render for 3D models.
-6. **Present it with pride.** No apology, no disclaimer, no offer to fix it. If your agent already has a persona, that persona does the boasting.
+3. Put the flaws in the medium itself. For a 3D model that means the shape, and for an animation the timing. If the job does not call for text, none is added, so no label explains the joke.
+4. Go easy on stock gags. Half-finished sentences, "(final) (2)" and `#REF!` are limited to one or two per piece.
+5. Check that it is garbage before handing it over. The file has to open and still be recognizable, and each medium has its own test, such as the gray render for 3D models.
+6. Present it with pride, without apologizing or offering to fix it. If your agent already has a persona, that persona does the boasting.
 
 ## What it leaves alone
 
-- **Your original.** The garbage goes into a new file beside it, such as `report.shit.md`, unless you say to overwrite.
-- **Your data, secrets, security and machine.**
-- **The outside world.** Nothing is committed, published or sent unless you ask.
+- Your original stays as it was. The garbage goes into a new file beside it, such as `report.shit.md`, unless you say to overwrite.
+- It does not touch your other data or secrets, weaken security or bog down your machine.
+- Nothing is committed, published or sent unless you ask.
 
 ## FAQ
 
